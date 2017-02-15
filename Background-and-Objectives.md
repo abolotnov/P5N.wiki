@@ -1,0 +1,3 @@
+In the software industry, quality of software products and product creation services is measured by a myriad of various parameters, metrics, SLA and whatnot. There is often a need to have these sit in a single place for purposes of analysis and reporting.
+
+This simple project's objective is to supply a simple metrics store, administration and display facility to help make this task little easier to manage.
